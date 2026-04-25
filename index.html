@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Calculateur - Apprendre JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>KADIATOU PETHE DIALLO</h1>
+        
+        <div class="calculator">
+            <!-- Écran d'affichage -->
+            <input type="text" id="screen" class="screen" value="0" disabled>
+            
+            <!-- Historique (bonus) -->
+            <div class="history" id="history">
+                &nbsp;
+            </div>
+            
+            <!-- Pavé numérique -->
+            <div class="buttons">
+                <!-- Ligne 1 : Effacement -->
+                <button class="clear" data-action="clear">C</button>
+                <button class="delete" data-action="delete">⌫</button>
+                <button class="operator" data-op="divide">÷</button>
+                <button class="operator" data-op="multiply">×</button>
+                
+                <!-- Ligne 2 -->
+                <button class="number" data-num="7">7</button>
+                <button class="number" data-num="8">8</button>
+                <button class="number" data-num="9">9</button>
+                <button class="operator" data-op="subtract">−</button>
+                
+                <!-- Ligne 3 -->
+                <button class="number" data-num="4">4</button>
+                <button class="number" data-num="5">5</button>
+                <button class="number" data-num="6">6</button>
+                <button class="operator" data-op="add">+</button>
+                
+                <!-- Ligne 4 -->
+                <button class="number" data-num="1">1</button>
+                <button class="number" data-num="2">2</button>
+                <button class="number" data-num="3">3</button>
+                <button class="equals" data-action="equals">=</button>
+                
+                <!-- Ligne 5 -->
+                <button class="number zero" data-num="0">0</button>
+                <button class="number" data-num=".">.</button>
+                <button class="operator percent" data-op="percent">%</button>
+                <button class="operator sign" data-op="sign">±</button>
+            </div>
+        </div>
+        
+        <div class="info">
+            <p>💡 Astuce : Utilise aussi le clavier numérique !</p>
+            <small>Projet d'apprentissage JavaScript - Calculateur simple</small>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

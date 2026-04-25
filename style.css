@@ -1,0 +1,163 @@
+/* Reset et base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+h1 {
+    color: white;
+    font-size: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Calculatrice */
+.calculator {
+    background: #1e1e2f;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Écran */
+.screen {
+    width: 100%;
+    height: 80px;
+    background: #2d2d3a;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 2.5rem;
+    text-align: right;
+    padding: 10px 20px;
+    font-family: monospace;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.screen:focus {
+    outline: none;
+}
+
+/* Historique */
+.history {
+    height: 24px;
+    color: #888;
+    text-align: right;
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+    font-family: monospace;
+}
+
+/* Grille des boutons */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    padding: 20px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: inherit;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Nombres */
+.number {
+    background: #2d2d3a;
+    color: white;
+}
+
+.number:hover {
+    background: #3d3d4a;
+}
+
+/* Opérateurs */
+.operator {
+    background: #ff8c00;
+    color: white;
+}
+
+/* Égal */
+.equals {
+    background: #00aa55;
+    color: white;
+}
+
+/* Effacement */
+.clear {
+    background: #cc3333;
+    color: white;
+}
+
+.delete {
+    background: #666;
+    color: white;
+}
+
+/* Bouton zéro (occupe 2 colonnes) */
+.zero {
+    grid-column: span 2;
+}
+
+/* Message info */
+.info {
+    text-align: center;
+    color: white;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.info p {
+    margin-bottom: 5px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .calculator {
+        padding: 16px;
+    }
+    
+    button {
+        padding: 15px;
+        font-size: 1.1rem;
+    }
+    
+    .screen {
+        height: 70px;
+        font-size: 2rem;
+    }
+}
